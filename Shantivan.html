@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shantivan Senior Care Home - A loving home for our elders. Professional care, compassion, and dignity for every resident.">
+<meta name="keywords" content="old age home, senior care, elder care, Shantivan, retirement home, assisted living">
+<title>Shantivan Senior Care Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --green: #2d7a4f;
+  --green-light: #3d9b65;
+  --green-pale: #e8f5ee;
+  --gold: #c9922a;
+  --gold-light: #f0c060;
+  --gold-pale: #fdf4e3;
+  --white: #ffffff;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-400: #9ca3af;
+  --gray-600: #4b5563;
+  --gray-800: #1f2937;
+  --warm-bg: #fdfaf6;
+  --text-dark: #1a2e1e;
+  --text-muted: #5a6b60;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+  --radius: 12px;
+  --radius-lg: 20px;
+}
+
+[data-theme="dark"] {
+  --white: #1a2420;
+  --gray-50: #1e2b24;
+  --gray-100: #243029;
+  --gray-200: #2e3d35;
+  --gray-400: #7a9080;
+  --gray-600: #a5b8ae;
+  --gray-800: #dceee4;
+  --warm-bg: #181f1b;
+  --text-dark: #e8f5ee;
+  --text-muted: #9ab8a8;
+  --green-pale: #1a2e22;
+  --gold-pale: #2a2010;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--warm-bg);
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray-200);
+  transition: all 0.3s;
+}
+[data-theme="dark"] .navbar { background: rgba(26,36,32,0.97); }
+.navbar-inner {
+  max-width: 1280px; margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px;
+}
+.logo {
+  display: flex; align-items: center; gap: 12px;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--green), var(--green-light));
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 20px;
+}
+.logo-text { line-height: 1.2; }
+.logo-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem; font-weight: 700; color: var(--green);
+}
+.logo-tagline { font-size: 0.7rem; color: var(--text-muted); }
+
+.nav-links {
+  display: flex; align-items: center; gap: 0.25rem; list-style: none;
+}
+.nav-links a {
+  text-decoration: none; color: var(--text-muted);
+  font-size: 0.85rem; font-weight: 500;
+  padding: 0.5rem 0.75rem; border-radius: 8px;
+  transition: all 0.2s;
+}
+.nav-links a:hover { color: var(--green); background: var(--green-pale); }
+.nav-links a.active { color: var(--green); background: var(--green-pale); }
+
+.nav-actions {
+  display: flex; align-items: center; gap: 0.75rem;
+}
+.btn-donate-nav {
+  background: var(--gold); color: white;
+  border: none; padding: 0.5rem 1.25rem;
+  border-radius: 50px; font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all 0.2s; text-decoration: none;
+  display: inline-block;
+}
+.btn-donate-nav:hover { background: var(--gold-light); transform: translateY(-1px); }
+.btn-theme {
+  background: none; border: 1px solid var(--gray-200);
+  color: var(--text-muted); width: 38px; height: 38px;
+  border-radius: 8px; cursor: pointer; font-size: 1rem;
+  transition: all 0.2s;
+}
+.btn-theme:hover { background: var(--gray-100); }
+
+.lang-select {
+  font-size: 0.8rem; padding: 0.35rem 0.6rem;
+  border: 1px solid var(--gray-200); border-radius: 8px;
+  background: var(--white); color: var(--text-muted); cursor: pointer;
+}
+
+.menu-toggle {
+  display: none; background: none; border: none;
+  color: var(--text-dark); font-size: 1.3rem; cursor: pointer;
+}
+
+/* SECTIONS */
+section { padding: 5rem 1.5rem; }
+.container { max-width: 1200px; margin: 0 auto; }
+.section-label {
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700; color: var(--text-dark);
+  line-height: 1.25;
+}
+.section-subtitle {
+  color: var(--text-muted); font-size: 1.05rem; margin-top: 0.75rem;
+  max-width: 560px;
+}
+.text-center { text-align: center; }
+.text-center .section-subtitle { margin: 0.75rem auto 0; }
+.divider {
+  width: 60px; height: 3px;
+  background: linear-gradient(90deg, var(--green), var(--gold));
+  border-radius: 2px; margin-top: 1rem;
+}
+.divider-center { margin: 1rem auto 0; }
+
+/* BUTTONS */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.75rem 1.75rem; border-radius: 50px;
+  font-weight: 600; font-size: 0.95rem; cursor: pointer;
+  border: none; text-decoration: none; transition: all 0.2s;
+}
+.btn-primary {
+  background: var(--green); color: white;
+}
+.btn-primary:hover { background: var(--green-light); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(45,122,79,0.35); }
+.btn-gold {
+  background: var(--gold); color: white;
+}
+.btn-gold:hover { background: #d9a030; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(201,146,42,0.35); }
+.btn-outline {
+  background: transparent; color: var(--green);
+  border: 2px solid var(--green);
+}
+.btn-outline:hover { background: var(--green); color: white; }
+.btn-white {
+  background: white; color: var(--green); font-weight: 700;
+}
+.btn-white:hover { background: var(--green-pale); transform: translateY(-2px); }
+
+/* CARDS */
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-200);
+  padding: 1.75rem;
+  transition: all 0.3s;
+}
+.card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); border-color: var(--green-pale); }
+
+/* GRID */
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+
+/* HERO */
+#home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2b1a 0%, #1a4a2a 50%, #0f2b1a 100%);
+  display: flex; align-items: center;
+  padding-top: 68px; position: relative; overflow: hidden;
+}
+.hero-bg-pattern {
+  position: absolute; inset: 0; opacity: 0.04;
+  background-image: radial-gradient(circle at 20% 50%, #fff 1px, transparent 1px),
+    radial-gradient(circle at 80% 20%, #fff 1px, transparent 1px),
+    radial-gradient(circle at 50% 80%, #fff 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-glow {
+  position: absolute;
+  width: 500px; height: 500px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,146,42,0.15) 0%, transparent 70%);
+  top: -100px; right: -100px;
+}
+.hero-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: center; position: relative;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.9); padding: 0.35rem 1rem;
+  border-radius: 50px; font-size: 0.8rem; font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+.hero-badge-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.6; transform: scale(0.8); } }
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+  font-weight: 700; color: white; line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.hero-title span { color: var(--gold-light); }
+.hero-sub {
+  color: rgba(255,255,255,0.75); font-size: 1.1rem; margin-bottom: 2rem;
+  max-width: 480px;
+}
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+
+.hero-quick-contact {
+  display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+}
+.qc-item {
+  display: flex; align-items: center; gap: 0.5rem;
+  color: rgba(255,255,255,0.75); font-size: 0.85rem;
+}
+.qc-item i { color: var(--gold-light); }
+
+.hero-visual {
+  display: flex; flex-direction: column; gap: 1.25rem;
+}
+.hero-card-main {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-lg); padding: 2rem;
+  backdrop-filter: blur(8px);
+}
+.hero-card-main .hcm-header {
+  display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;
+}
+.hcm-avatar {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: white;
+}
+.hcm-info h4 { color: white; font-size: 0.95rem; }
+.hcm-info p { color: rgba(255,255,255,0.6); font-size: 0.8rem; }
+.hero-stars { color: var(--gold-light); font-size: 0.9rem; margin-bottom: 0.5rem; }
+.hero-quote { color: rgba(255,255,255,0.75); font-size: 0.9rem; font-style: italic; }
+
+.hero-stats-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem;
+}
+.hstat {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px; padding: 1rem; text-align: center;
+}
+.hstat-num {
+  font-size: 1.6rem; font-weight: 700; color: var(--gold-light);
+  font-family: 'Playfair Display', serif;
+}
+.hstat-label { font-size: 0.72rem; color: rgba(255,255,255,0.55); margin-top: 0.2rem; }
+
+/* STATS SECTION */
+#stats { background: var(--green); padding: 4rem 1.5rem; }
+.stats-grid {
+  max-width: 1000px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem; text-align: center;
+}
+.stat-item {}
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem; font-weight: 700; color: white;
+}
+.stat-plus { color: var(--gold-light); }
+.stat-label { color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-top: 0.25rem; }
+
+/* MISSION VISION */
+#about-home { background: var(--warm-bg); }
+.mv-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+}
+.mv-text-block {}
+.mv-card {
+  background: var(--white); border-radius: var(--radius);
+  border-left: 4px solid var(--green); padding: 1.5rem;
+  margin-top: 1.5rem; box-shadow: var(--shadow-sm);
+}
+.mv-card h4 {
+  font-size: 1rem; font-weight: 600; color: var(--green); margin-bottom: 0.5rem;
+}
+.mv-card p { color: var(--text-muted); font-size: 0.92rem; }
+
+.mv-image-stack { position: relative; }
+.mv-img-main {
+  width: 100%; aspect-ratio: 4/3;
+  background: linear-gradient(135deg, var(--green-pale), var(--green));
+  border-radius: var(--radius-lg); overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 6rem; color: rgba(255,255,255,0.4);
+  position: relative;
+}
+.mv-img-badge {
+  position: absolute; bottom: 1.5rem; right: 1.5rem;
+  background: white; border-radius: var(--radius); padding: 1rem 1.25rem;
+  box-shadow: var(--shadow-md); text-align: center;
+}
+.mv-img-badge .big { font-size: 1.8rem; font-weight: 700; color: var(--green); font-family: 'Playfair Display', serif; }
+.mv-img-badge .small { font-size: 0.75rem; color: var(--text-muted); }
+
+/* SUCCESS STORIES */
+#stories { background: var(--gray-50); }
+.story-card {
+  background: var(--white); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); padding: 2rem;
+  transition: all 0.3s;
+}
+.story-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+.story-avatar {
+  width: 60px; height: 60px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--green-pale), var(--green));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; color: var(--green); margin-bottom: 1rem;
+}
+.story-quote { color: var(--text-muted); font-style: italic; font-size: 0.93rem; margin-bottom: 1rem; }
+.story-name { font-weight: 600; color: var(--text-dark); }
+.story-info { font-size: 0.8rem; color: var(--text-muted); }
+.story-stars { color: var(--gold); margin-bottom: 0.75rem; font-size: 0.9rem; }
+
+/* ABOUT PAGE */
+#about { background: var(--warm-bg); }
+.about-timeline { margin-top: 2.5rem; }
+.timeline-item {
+  display: flex; gap: 1.5rem; margin-bottom: 2rem;
+}
+.timeline-dot-col { display: flex; flex-direction: column; align-items: center; }
+.timeline-dot {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--green); border: 3px solid var(--green-pale);
+  flex-shrink: 0;
+}
+.timeline-line { width: 2px; background: var(--gray-200); flex: 1; margin-top: 4px; }
+.timeline-year { font-weight: 700; color: var(--green); font-size: 0.85rem; margin-bottom: 0.25rem; }
+.timeline-text { color: var(--text-muted); font-size: 0.9rem; }
+
+.why-grid { margin-top: 3rem; }
+.why-card {
+  display: flex; gap: 1.25rem; align-items: flex-start;
+  background: var(--white); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); padding: 1.5rem;
+  transition: all 0.3s;
+}
+.why-card:hover { border-color: var(--green); box-shadow: var(--shadow-md); }
+.why-icon {
+  width: 48px; height: 48px; border-radius: 10px;
+  background: var(--green-pale); color: var(--green);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; flex-shrink: 0;
+}
+.why-title { font-weight: 600; color: var(--text-dark); margin-bottom: 0.3rem; }
+.why-text { color: var(--text-muted); font-size: 0.88rem; }
+
+.team-card { text-align: center; }
+.team-avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--green), var(--green-light));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; color: white; margin: 0 auto 1rem;
+  border: 3px solid var(--green-pale);
+}
+.team-name { font-weight: 600; color: var(--text-dark); margin-bottom: 0.2rem; }
+.team-role { font-size: 0.82rem; color: var(--green); font-weight: 500; margin-bottom: 0.5rem; }
+.team-exp { font-size: 0.8rem; color: var(--text-muted); }
+
+/* FACILITIES */
+#facilities { background: var(--gray-50); }
+.facility-card {
+  background: var(--white); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); overflow: hidden; transition: all 0.3s;
+}
+.facility-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+.facility-icon-box {
+  height: 120px; background: linear-gradient(135deg, var(--green-pale), rgba(45,122,79,0.15));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem; color: var(--green);
+}
+.facility-body { padding: 1.5rem; }
+.facility-title { font-weight: 600; color: var(--text-dark); margin-bottom: 0.5rem; }
+.facility-text { color: var(--text-muted); font-size: 0.88rem; }
+.facility-tag {
+  display: inline-block; margin-top: 0.75rem;
+  background: var(--green-pale); color: var(--green);
+  font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+}
+
+/* GALLERY */
+#gallery { background: var(--warm-bg); }
+.gallery-tabs {
+  display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 2rem 0;
+}
+.gallery-tab {
+  padding: 0.5rem 1.25rem; border-radius: 50px;
+  border: 1.5px solid var(--gray-200); background: var(--white);
+  color: var(--text-muted); font-size: 0.85rem; font-weight: 500;
+  cursor: pointer; transition: all 0.2s;
+}
+.gallery-tab.active, .gallery-tab:hover {
+  background: var(--green); color: white; border-color: var(--green);
+}
+.gallery-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem;
+}
+.gallery-item {
+  aspect-ratio: 4/3; border-radius: var(--radius);
+  overflow: hidden; cursor: pointer; position: relative;
+  background: var(--green-pale); display: flex; align-items: center;
+  justify-content: center; font-size: 3rem; color: var(--green);
+  transition: all 0.3s;
+}
+.gallery-item:hover { transform: scale(1.03); box-shadow: var(--shadow-lg); }
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: rgba(15,43,26,0.7); opacity: 0;
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 2rem; transition: all 0.3s;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-caption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 0.75rem; background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  color: white; font-size: 0.8rem; font-weight: 500;
+  transform: translateY(100%); transition: all 0.3s;
+}
+.gallery-item:hover .gallery-caption { transform: translateY(0); }
+
+/* LIGHTBOX */
+.lightbox {
+  display: none; position: fixed; inset: 0; z-index: 9999;
+  background: rgba(0,0,0,0.95); align-items: center; justify-content: center;
+}
+.lightbox.open { display: flex; }
+.lightbox-content {
+  max-width: 800px; width: 90%; text-align: center;
+  color: white; font-size: 5rem; padding: 2rem;
+}
+.lightbox-close {
+  position: absolute; top: 1.5rem; right: 1.5rem;
+  color: white; font-size: 2rem; cursor: pointer; background: none; border: none;
+}
+
+/* DONATION */
+#donation { background: var(--gray-50); }
+.donation-layout {
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: start;
+}
+.donation-form-box {
+  background: var(--white); border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200); padding: 2.5rem;
+  box-shadow: var(--shadow-md);
+}
+.amount-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin: 1.25rem 0; }
+.amount-btn {
+  padding: 1rem; border: 2px solid var(--gray-200);
+  border-radius: var(--radius); background: var(--white);
+  cursor: pointer; text-align: center; transition: all 0.2s;
+}
+.amount-btn:hover, .amount-btn.selected {
+  border-color: var(--green); background: var(--green-pale);
+}
+.amount-btn .amount { font-size: 1.2rem; font-weight: 700; color: var(--green); }
+.amount-btn .label { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.2rem; }
+
+.custom-amount {
+  margin-bottom: 1.25rem;
+}
+.form-group { margin-bottom: 1.25rem; }
+.form-label { display: block; font-size: 0.85rem; font-weight: 500; color: var(--text-dark); margin-bottom: 0.4rem; }
+.form-input {
+  width: 100%; padding: 0.75rem 1rem;
+  border: 1.5px solid var(--gray-200); border-radius: 10px;
+  font-size: 0.95rem; color: var(--text-dark); background: var(--white);
+  transition: all 0.2s; outline: none;
+}
+.form-input:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(45,122,79,0.1); }
+
+.payment-methods { margin-top: 1.25rem; }
+.pm-label { font-size: 0.8rem; font-weight: 500; color: var(--text-muted); margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.pm-buttons { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.pm-btn {
+  flex: 1; min-width: 100px; padding: 0.75rem 1rem;
+  border: 1.5px solid var(--gray-200); border-radius: 10px;
+  background: var(--white); cursor: pointer; font-size: 0.85rem;
+  font-weight: 600; transition: all 0.2s; color: var(--text-dark);
+}
+.pm-btn:hover { border-color: var(--green); background: var(--green-pale); color: var(--green); }
+.pm-btn.active { border-color: var(--green); background: var(--green-pale); color: var(--green); }
+
+.progress-section { margin: 1.5rem 0; }
+.progress-header { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem; }
+.progress-bar { height: 8px; background: var(--gray-200); border-radius: 50px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, var(--green), var(--gold)); border-radius: 50px; transition: width 1s ease; }
+
+.donation-sidebar {}
+.qr-card {
+  background: var(--white); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); padding: 1.5rem; margin-bottom: 1.25rem;
+  text-align: center;
+}
+.qr-placeholder {
+  width: 160px; height: 160px; margin: 1rem auto;
+  background: var(--gray-100); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 4rem; color: var(--gray-400);
+}
+.recent-donors {}
+.donor-item {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 0; border-bottom: 1px solid var(--gray-200);
+}
+.donor-item:last-child { border-bottom: none; }
+.donor-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--green-pale); color: var(--green);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 0.85rem;
+}
+.donor-name { font-size: 0.88rem; font-weight: 500; color: var(--text-dark); }
+.donor-amount { font-size: 0.8rem; color: var(--green); font-weight: 600; }
+.donor-time { font-size: 0.75rem; color: var(--text-muted); margin-left: auto; }
+
+/* REVIEWS */
+#reviews { background: var(--warm-bg); }
+.review-carousel { position: relative; overflow: hidden; }
+.review-track { display: flex; gap: 1.5rem; transition: transform 0.5s ease; }
+.review-card {
+  flex: 0 0 calc(33.33% - 1rem); background: var(--white);
+  border-radius: var(--radius); border: 1px solid var(--gray-200);
+  padding: 1.75rem;
+}
+.review-avatar {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--green), var(--green-light));
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 600; margin-bottom: 1rem;
+}
+.review-stars { color: var(--gold); margin-bottom: 0.75rem; }
+.review-text { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; font-style: italic; }
+.review-name { font-weight: 600; color: var(--text-dark); font-size: 0.9rem; }
+.review-relation { font-size: 0.78rem; color: var(--text-muted); }
+
+.carousel-controls { display: flex; justify-content: center; gap: 0.5rem; margin-top: 2rem; }
+.carousel-btn {
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1.5px solid var(--gray-200); background: var(--white);
+  cursor: pointer; font-size: 0.9rem; color: var(--green);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s;
+}
+.carousel-btn:hover { background: var(--green); color: white; border-color: var(--green); }
+.carousel-dots { display: flex; gap: 0.4rem; align-items: center; }
+.carousel-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gray-200); cursor: pointer; }
+.carousel-dot.active { background: var(--green); width: 20px; border-radius: 4px; }
+
+/* EVENTS */
+#events { background: var(--gray-50); }
+.event-card {
+  background: var(--white); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); overflow: hidden; transition: all 0.3s;
+}
+.event-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+.event-header {
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, var(--green), var(--green-light));
+  color: white;
+  display: flex; justify-content: space-between; align-items: flex-start;
+}
+.event-date-badge {
+  text-align: center; background: rgba(255,255,255,0.2);
+  border-radius: 8px; padding: 0.4rem 0.75rem;
+}
+.event-day { font-size: 1.4rem; font-weight: 700; line-height: 1; }
+.event-month { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.85; }
+.event-title { font-weight: 600; font-size: 1rem; flex: 1; margin-right: 1rem; }
+.event-body { padding: 1.25rem 1.5rem; }
+.event-meta { display: flex; gap: 1rem; margin-bottom: 0.75rem; font-size: 0.82rem; color: var(--text-muted); }
+.event-meta span { display: flex; align-items: center; gap: 0.3rem; }
+.event-desc { color: var(--text-muted); font-size: 0.88rem; margin-bottom: 1rem; }
+.event-tag {
+  display: inline-block; background: var(--gold-pale); color: var(--gold);
+  font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.6rem;
+  border-radius: 50px; margin-bottom: 1rem;
+}
+
+/* VOLUNTEER */
+#volunteer { background: var(--warm-bg); }
+.volunteer-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.volunteer-form-box {
+  background: var(--white); border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200); padding: 2.5rem;
+  box-shadow: var(--shadow-md);
+}
+.vol-benefits { margin-top: 2rem; }
+.benefit-item {
+  display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 1rem;
+}
+.benefit-icon {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: var(--green-pale); color: var(--green);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; flex-shrink: 0; margin-top: 0.1rem;
+}
+.benefit-title { font-weight: 600; font-size: 0.9rem; color: var(--text-dark); }
+.benefit-text { font-size: 0.82rem; color: var(--text-muted); }
+
+/* CONTACT */
+#contact { background: var(--gray-50); }
+.contact-layout { display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; align-items: start; }
+.contact-info-card {
+  background: var(--green); border-radius: var(--radius-lg);
+  padding: 2.5rem; color: white;
+}
+.contact-info-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 2rem; }
+.contact-item { display: flex; gap: 1rem; margin-bottom: 1.5rem; align-items: flex-start; }
+.contact-item-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: rgba(255,255,255,0.15);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; flex-shrink: 0;
+}
+.contact-item-label { font-size: 0.75rem; opacity: 0.7; margin-bottom: 0.2rem; }
+.contact-item-value { font-size: 0.95rem; font-weight: 500; }
+.social-links { display: flex; gap: 0.75rem; margin-top: 2rem; }
+.social-btn {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: rgba(255,255,255,0.15); color: white;
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; font-size: 1rem; transition: all 0.2s;
+}
+.social-btn:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); }
+
+.contact-form-box {
+  background: var(--white); border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200); padding: 2.5rem;
+}
+.map-embed {
+  margin-top: 1.5rem; height: 220px; border-radius: var(--radius);
+  overflow: hidden; background: var(--green-pale);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--green); font-size: 3rem;
+  border: 1px solid var(--gray-200);
+}
+
+.whatsapp-btn {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 100;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25D366; color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: all 0.2s;
+}
+.whatsapp-btn:hover { transform: scale(1.1) translateY(-2px); }
+
+/* NEWSLETTER */
+#newsletter { background: linear-gradient(135deg, var(--green), #1a4a2a); padding: 4rem 1.5rem; }
+.newsletter-inner {
+  max-width: 600px; margin: 0 auto; text-align: center;
+}
+.newsletter-inner h2 { font-family: 'Playfair Display', serif; color: white; font-size: 2rem; margin-bottom: 0.75rem; }
+.newsletter-inner p { color: rgba(255,255,255,0.75); margin-bottom: 2rem; }
+.newsletter-form { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
+.newsletter-input {
+  flex: 1; min-width: 250px; padding: 0.85rem 1.25rem;
+  border: none; border-radius: 50px; font-size: 0.95rem; outline: none;
+}
+.newsletter-btn {
+  background: var(--gold); color: white; border: none;
+  padding: 0.85rem 2rem; border-radius: 50px;
+  font-weight: 600; cursor: pointer; white-space: nowrap; transition: all 0.2s;
+}
+.newsletter-btn:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+/* FOOTER */
+footer {
+  background: #0f2b1a; color: rgba(255,255,255,0.75);
+  padding: 4rem 1.5rem 2rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem; margin-bottom: 3rem;
+}
+.footer-brand .logo-name { font-size: 1.2rem; }
+.footer-brand p { font-size: 0.88rem; margin: 1rem 0; line-height: 1.7; }
+.footer-col h4 { color: white; font-size: 0.9rem; font-weight: 600; margin-bottom: 1rem; }
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 0.6rem; }
+.footer-links a { color: rgba(255,255,255,0.65); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+.footer-links a:hover { color: var(--gold-light); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 1rem; font-size: 0.82rem;
+}
+
+/* ADMIN */
+#admin { display: none; background: var(--warm-bg); }
+.admin-login-box {
+  max-width: 420px; margin: 4rem auto;
+  background: var(--white); border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200); padding: 3rem;
+  box-shadow: var(--shadow-lg);
+}
+.admin-dashboard {
+  display: grid; grid-template-columns: 240px 1fr; min-height: calc(100vh - 68px);
+}
+.admin-sidebar {
+  background: #0f2b1a; padding: 2rem 1rem;
+}
+.admin-sidebar h3 { color: var(--gold-light); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; margin: 1.5rem 0 0.5rem; padding-left: 0.5rem; }
+.admin-nav-item {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.6rem 0.75rem; border-radius: 8px; cursor: pointer;
+  color: rgba(255,255,255,0.7); font-size: 0.88rem; transition: all 0.2s;
+  margin-bottom: 0.25rem;
+}
+.admin-nav-item:hover, .admin-nav-item.active { background: rgba(255,255,255,0.1); color: white; }
+.admin-main { padding: 2rem; overflow-y: auto; }
+.admin-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+.metric-card {
+  background: var(--white); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); padding: 1.5rem;
+}
+.metric-num { font-size: 2rem; font-weight: 700; color: var(--green); font-family: 'Playfair Display', serif; }
+.metric-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem; }
+.metric-change { font-size: 0.75rem; color: var(--green-light); margin-top: 0.5rem; }
+
+/* MULTI-LANG */
+[data-lang="hi"] .en { display: none !important; }
+[data-lang="hi"] .hi { display: inline !important; }
+[data-lang="gu"] .en { display: none !important; }
+[data-lang="gu"] .gu { display: inline !important; }
+.hi, .gu { display: none; }
+
+/* TOAST */
+.toast {
+  position: fixed; bottom: 6rem; right: 2rem; z-index: 9998;
+  background: var(--green); color: white;
+  padding: 0.85rem 1.5rem; border-radius: var(--radius);
+  font-size: 0.9rem; font-weight: 500;
+  transform: translateY(100px); opacity: 0; transition: all 0.4s;
+  box-shadow: var(--shadow-lg);
+}
+.toast.show { transform: translateY(0); opacity: 1; }
+
+/* MOBILE NAV */
+.mobile-menu {
+  display: none; position: fixed; inset: 0; top: 68px; z-index: 999;
+  background: var(--white); padding: 2rem 1.5rem; overflow-y: auto;
+}
+.mobile-menu.open { display: block; }
+.mobile-nav-links { list-style: none; }
+.mobile-nav-links li { border-bottom: 1px solid var(--gray-200); }
+.mobile-nav-links a {
+  display: block; padding: 1rem 0; color: var(--text-dark);
+  text-decoration: none; font-weight: 500; font-size: 1.05rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .hero-visual { max-width: 460px; }
+  .mv-grid { grid-template-columns: 1fr; }
+  .donation-layout { grid-template-columns: 1fr; }
+  .volunteer-layout { grid-template-columns: 1fr; }
+  .contact-layout { grid-template-columns: 1fr; }
+  .review-card { flex: 0 0 calc(50% - 0.75rem); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .admin-dashboard { grid-template-columns: 1fr; }
+  .admin-sidebar { display: none; }
+}
+@media (max-width: 640px) {
+  .nav-links, .nav-actions { display: none; }
+  .menu-toggle { display: block; }
+  section { padding: 3.5rem 1.25rem; }
+  .hero-stats-grid { grid-template-columns: repeat(3, 1fr); }
+  .review-card { flex: 0 0 calc(100% - 0); }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .amount-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-in { animation: fadeInUp 0.6s ease forwards; }
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+
+/* COUNTER ANIMATION */
+.count-up { transition: all 0.3s; }
+
+/* PAGE SECTIONS VISIBILITY */
+.page-section { display: none; }
+.page-section.active { display: block; }
+#home { display: flex; }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="logo" onclick="showPage('home')">
+      <div class="logo-icon"><i class="fas fa-heart"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">Shantivan</div>
+        <div class="logo-tagline">Senior Care Home</div>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+      <li><a href="#" onclick="showPage('about')" id="nav-about">About</a></li>
+      <li><a href="#" onclick="showPage('facilities')" id="nav-facilities">Facilities</a></li>
+      <li><a href="#" onclick="showPage('gallery')" id="nav-gallery">Gallery</a></li>
+      <li><a href="#" onclick="showPage('donation')" id="nav-donation">Donate</a></li>
+      <li><a href="#" onclick="showPage('reviews')" id="nav-reviews">Reviews</a></li>
+      <li><a href="#" onclick="showPage('events')" id="nav-events">Events</a></li>
+      <li><a href="#" onclick="showPage('volunteer')" id="nav-volunteer">Volunteer</a></li>
+      <li><a href="#" onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <select class="lang-select" onchange="setLang(this.value)">
+        <option value="en">🌐 EN</option>
+        <option value="hi">हि HI</option>
+        <option value="gu">ગુ GU</option>
+      </select>
+      <button class="btn-theme" onclick="toggleTheme()" title="Toggle dark mode">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <a href="#" class="btn-donate-nav" onclick="showPage('donation')">❤️ Donate Now</a>
+    </div>
+    <button class="menu-toggle" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul class="mobile-nav-links">
+    <li><a href="#" onclick="showPage('home');toggleMobileMenu()">🏠 Home</a></li>
+    <li><a href="#" onclick="showPage('about');toggleMobileMenu()">ℹ️ About Us</a></li>
+    <li><a href="#" onclick="showPage('facilities');toggleMobileMenu()">🏥 Facilities</a></li>
+    <li><a href="#" onclick="showPage('gallery');toggleMobileMenu()">📷 Gallery</a></li>
+    <li><a href="#" onclick="showPage('donation');toggleMobileMenu()">❤️ Donation</a></li>
+    <li><a href="#" onclick="showPage('reviews');toggleMobileMenu()">⭐ Reviews</a></li>
+    <li><a href="#" onclick="showPage('events');toggleMobileMenu()">📅 Events</a></li>
+    <li><a href="#" onclick="showPage('volunteer');toggleMobileMenu()">🤝 Volunteer</a></li>
+    <li><a href="#" onclick="showPage('contact');toggleMobileMenu()">📞 Contact</a></li>
+    <li><a href="#" onclick="showPage('admin');toggleMobileMenu()">🔐 Admin</a></li>
+  </ul>
+</div>
+
+<!-- ======================== HOME PAGE ======================== -->
+<section id="home" class="page-section active">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-content animate-in">
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        <span><span class="en">Est. 2003 · Ahmedabad, Gujarat</span><span class="hi">स्थापित 2003 · अहमदाबाद</span><span class="gu">સ્થાપના 2003 · અમદાવાદ</span></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="en">Caring for Those Who<br><span>Once Cared for Us</span></span>
+        <span class="hi" style="display:none">उनकी देखभाल जिन्होंने<br><span>हमारी परवाह की</span></span>
+        <span class="gu" style="display:none">તેમની સંભાળ જેઓ<br><span>અગાઉ આપણી સંભાળ લેતા</span></span>
+      </h1>
+      <p class="hero-sub">
+        <span class="en">A warm, professional haven where every senior resident receives dignified care, compassion, and the joy of community — just like family.</span>
+        <span class="hi" style="display:none">एक गर्म, पेशेवर आश्रय जहां हर वरिष्ठ निवासी को सम्मानजनक देखभाल और परिवार जैसा प्यार मिलता है।</span>
+        <span class="gu" style="display:none">એક ઉષ્ણ, વ્યાવસાયિક આশ્રય જ્યાં દરેક વરિષ્ઠ નિવાસી ને ઘર જેવો પ્રેમ મળે છે।</span>
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-gold" onclick="showPage('donation')">
+          <i class="fas fa-heart"></i> Donate Now
+        </a>
+        <a href="#" class="btn btn-outline" style="color:white;border-color:rgba(255,255,255,0.4)" onclick="showPage('about')">
+          Learn More <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="hero-quick-contact">
+        <div class="qc-item"><i class="fas fa-phone"></i> <span>+91 79 2748 3210</span></div>
+        <div class="qc-item"><i class="fas fa-envelope"></i> <span>care@shantivan.org</span></div>
+        <div class="qc-item"><i class="fas fa-map-marker-alt"></i> <span>Ahmedabad, GJ</span></div>
+      </div>
+    </div>
+    <div class="hero-visual animate-in delay-2">
+      <div class="hero-card-main">
+        <div class="hcm-header">
+          <div class="hcm-avatar"><i class="fas fa-user-circle"></i></div>
+          <div class="hcm-info">
+            <h4>Ramaben Patel, 78</h4>
+            <p>Resident since 2019 · Room 14</p>
+          </div>
+        </div>
+        <div class="hero-stars">★★★★★</div>
+        <p class="hero-quote">"Shantivan feels like my own home. The staff treats me with so much love and respect — I couldn't ask for more."</p>
+      </div>
+      <div class="hero-stats-grid">
+        <div class="hstat">
+          <div class="hstat-num" data-target="127">0</div>
+          <div class="hstat-label">Residents</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num" data-target="84">0</div>
+          <div class="hstat-label">Volunteers</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num" data-target="21">0</div>
+          <div class="hstat-label">Years Serving</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<div id="stats" class="page-section active">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <div class="stat-num"><span class="count-up" data-target="127">127</span><span class="stat-plus">+</span></div>
+      <div class="stat-label">Happy Residents</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span class="count-up" data-target="84">84</span></div>
+      <div class="stat-label">Active Volunteers</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">₹<span class="count-up" data-target="48">48</span>L<span class="stat-plus">+</span></div>
+      <div class="stat-label">Donations Received</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span class="count-up" data-target="21">21</span></div>
+      <div class="stat-label">Years of Service</div>
+    </div>
+  </div>
+</div>
+
+<!-- MISSION & VISION (HOME) -->
+<section id="about-home" class="page-section active">
+  <div class="container">
+    <div class="mv-grid">
+      <div class="mv-text-block">
+        <p class="section-label">Who We Are</p>
+        <h2 class="section-title">Rooted in compassion,<br>driven by dignity</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle" style="max-width:100%">Since 2003, Shantivan Senior Care Home has been Ahmedabad's most trusted home for the elderly, providing medical care, emotional support, and a vibrant community.</p>
+        <div class="mv-card">
+          <h4><i class="fas fa-bullseye" style="margin-right:0.5rem"></i>Our Mission</h4>
+          <p>To provide every senior resident with safe, compassionate, and dignified care — ensuring physical wellness, emotional fulfillment, and a sense of belonging every single day.</p>
+        </div>
+        <div class="mv-card" style="border-left-color: var(--gold)">
+          <h4 style="color:var(--gold)"><i class="fas fa-eye" style="margin-right:0.5rem"></i>Our Vision</h4>
+          <p>A Gujarat where no elder lives alone or without care — where every community rallies around its oldest members with love, resources, and respect.</p>
+        </div>
+        <div style="margin-top:1.75rem">
+          <a href="#" class="btn btn-primary" onclick="showPage('about')">Our Full Story <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="mv-image-stack">
+        <div class="mv-img-main">
+          <i class="fas fa-hands-helping"></i>
+          <div class="mv-img-badge">
+            <div class="big">4.9★</div>
+            <div class="small">Google Rating</div>
+            <div class="small" style="color:var(--green);font-weight:600">200+ Reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUCCESS STORIES (HOME) -->
+<section id="stories" class="page-section active">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Testimonials</p>
+      <h2 class="section-title">Voices from Our Family</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="grid-3" style="margin-top:3rem">
+      <div class="story-card">
+        <div class="story-avatar"><i class="fas fa-user"></i></div>
+        <div class="story-stars">★★★★★</div>
+        <p class="story-quote">"My mother has been here for 3 years. The staff knows her by name, remembers her favourite bhajans, and makes sure she takes her medicines on time. We couldn't have chosen better."</p>
+        <div class="story-name">Harsh Mehta</div>
+        <div class="story-info">Son of Resident · Vadodara</div>
+      </div>
+      <div class="story-card">
+        <div class="story-avatar" style="background:linear-gradient(135deg,var(--gold-pale),var(--gold));color:var(--gold)"><i class="fas fa-user-friends"></i></div>
+        <div class="story-stars">★★★★★</div>
+        <p class="story-quote">"After my wife passed, I was alone. Shantivan gave me back a community. I play chess, do yoga, and have friends my age. I am genuinely happy here."</p>
+        <div class="story-name">Ramanlal Shah, 81</div>
+        <div class="story-info">Resident since 2020</div>
+      </div>
+      <div class="story-card">
+        <div class="story-avatar" style="background:linear-gradient(135deg,#e8f0fe,#4285f4);color:#4285f4"><i class="fas fa-stethoscope"></i></div>
+        <div class="story-stars">★★★★★</div>
+        <p class="story-quote">"As a doctor, I recommend Shantivan to families who can't provide 24-hour care at home. The medical protocols are professional and the nurses genuinely care."</p>
+        <div class="story-name">Dr. Priya Sharma</div>
+        <div class="story-info">Physician · Referring Doctor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== ABOUT PAGE ======================== -->
+<section id="about" class="page-section" style="padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">About Us</p>
+      <h2 class="section-title">Our Story, Our Purpose</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle" style="margin:1rem auto 0">Two decades of serving elders with dignity, warmth, and professional excellence.</p>
+    </div>
+
+    <!-- History Timeline -->
+    <div style="max-width:700px;margin:3rem auto 0">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:2rem;color:var(--text-dark)">Our Journey</h3>
+      <div class="about-timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot-col"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div><div class="timeline-year">2003</div><p class="timeline-text">Founded by Shri Kantibhai Patel with a single cottage housing 12 residents. Built on the belief that every elder deserves family-level care.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot-col"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div><div class="timeline-year">2008</div><p class="timeline-text">Expanded to full campus with medical wing, dining hall, and gardens. First nursing staff recruited with formal geriatric training.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot-col"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div><div class="timeline-year">2014</div><p class="timeline-text">Received Gujarat Government's "Best Elder Care Institution" award. Launched volunteer programme attracting 50+ dedicated helpers.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot-col"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div><div class="timeline-year">2019</div><p class="timeline-text">Added memory care wing for residents with dementia and Alzheimer's. Reached 100 residents milestone.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot-col"><div class="timeline-dot"></div></div>
+          <div><div class="timeline-year">2024</div><p class="timeline-text">127 residents, 84 volunteers, and a 4.9★ Google rating. Expanding physiotherapy centre and telemedicine services.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Objectives -->
+    <div style="margin-top:4rem">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:1.5rem;color:var(--text-dark)">Our Objectives</h3>
+      <div class="grid-3">
+        <div class="card"><div style="color:var(--green);font-size:1.8rem;margin-bottom:0.75rem"><i class="fas fa-shield-alt"></i></div><h4 style="font-weight:600;margin-bottom:0.4rem">Safety First</h4><p style="color:var(--text-muted);font-size:0.88rem">24/7 medical monitoring, fall prevention, and emergency response protocols for every resident.</p></div>
+        <div class="card"><div style="color:var(--gold);font-size:1.8rem;margin-bottom:0.75rem"><i class="fas fa-heart"></i></div><h4 style="font-weight:600;margin-bottom:0.4rem">Emotional Wellbeing</h4><p style="color:var(--text-muted);font-size:0.88rem">Regular counselling, social activities, and family coordination to keep spirits high and hearts full.</p></div>
+        <div class="card"><div style="color:var(--green);font-size:1.8rem;margin-bottom:0.75rem"><i class="fas fa-apple-alt"></i></div><h4 style="font-weight:600;margin-bottom:0.4rem">Holistic Health</h4><p style="color:var(--text-muted);font-size:0.88rem">Nutrition, physiotherapy, yoga, and regular health check-ups tailored to each individual's needs.</p></div>
+        <div class="card"><div style="color:var(--gold);font-size:1.8rem;margin-bottom:0.75rem"><i class="fas fa-users"></i></div><h4 style="font-weight:600;margin-bottom:0.4rem">Community</h4><p style="color:var(--text-muted);font-size:0.88rem">Festivals, cultural events, hobby clubs, and intergenerational volunteer engagement programmes.</p></div>
+        <div class="card"><div style="color:var(--green);font-size:1.8rem;margin-bottom:0.75rem"><i class="fas fa-hand-holding-heart"></i></div><h4 style="font-weight:600;margin-bottom:0.4rem">Family Involvement</h4><p style="color:var(--text-muted);font-size:0.88rem">Monthly family days, digital video calls, and transparent care updates keep families connected.</p></div>
+        <div class="card"><div style="color:var(--gold);font-size:1.8rem;margin-bottom:0.75rem"><i class="fas fa-graduation-cap"></i></div><h4 style="font-weight:600;margin-bottom:0.4rem">Staff Excellence</h4><p style="color:var(--text-muted);font-size:0.88rem">Continuous geriatric care training, mental health support for staff, and fair employment practices.</p></div>
+      </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div style="margin-top:4rem">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:1.5rem;color:var(--text-dark)">Why Choose Shantivan?</h3>
+      <div class="grid-2 why-grid">
+        <div class="why-card"><div class="why-icon"><i class="fas fa-clock"></i></div><div><div class="why-title">24/7 Medical Support</div><div class="why-text">Round-the-clock nursing and on-call doctor availability for peace of mind, day and night.</div></div></div>
+        <div class="why-card"><div class="why-icon"><i class="fas fa-utensils"></i></div><div><div class="why-title">Nutritionist-Approved Meals</div><div class="why-text">Fresh, seasonal, diet-specific vegetarian meals prepared under a certified nutritionist's guidance.</div></div></div>
+        <div class="why-card"><div class="why-icon"><i class="fas fa-certificate"></i></div><div><div class="why-title">Government Certified</div><div class="why-text">Registered under Gujarat State Social Welfare Department with annual compliance audits.</div></div></div>
+        <div class="why-card"><div class="why-icon"><i class="fas fa-smile"></i></div><div><div class="why-title">4.9★ Resident Satisfaction</div><div class="why-text">Consistently rated as the highest-satisfaction care home in Ahmedabad across 200+ Google reviews.</div></div></div>
+      </div>
+    </div>
+
+    <!-- Team -->
+    <div style="margin-top:4rem">
+      <div class="text-center" style="margin-bottom:2rem">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--text-dark)">Our Team</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem">Dedicated professionals who treat every resident like family</p>
+      </div>
+      <div class="grid-4">
+        <div class="card team-card"><div class="team-avatar">👨‍⚕️</div><div class="team-name">Dr. Arvind Shah</div><div class="team-role">Medical Director</div><div class="team-exp">25 yrs experience · MD Geriatrics</div></div>
+        <div class="card team-card"><div class="team-avatar">👩‍⚕️</div><div class="team-name">Sr. Meena Joshi</div><div class="team-role">Head of Nursing</div><div class="team-exp">18 yrs experience · RN, GCN</div></div>
+        <div class="card team-card"><div class="team-avatar">👩‍💼</div><div class="team-name">Priya Desai</div><div class="team-role">Operations Manager</div><div class="team-exp">12 yrs in elder care mgmt</div></div>
+        <div class="card team-card"><div class="team-avatar">👨‍🍳</div><div class="team-name">Chef Ramesh Nair</div><div class="team-role">Nutrition & Food Head</div><div class="team-exp">Certified Nutritionist, 15 yrs</div></div>
+        <div class="card team-card"><div class="team-avatar">👩‍🎓</div><div class="team-name">Dr. Sonal Patel</div><div class="team-role">Psychologist</div><div class="team-exp">Specialist in senior mental health</div></div>
+        <div class="card team-card"><div class="team-avatar">🧘</div><div class="team-name">Vijay Rana</div><div class="team-role">Wellness Coordinator</div><div class="team-exp">Yoga, physio & activities lead</div></div>
+        <div class="card team-card"><div class="team-avatar">👩‍💻</div><div class="team-name">Aarti Kapoor</div><div class="team-role">Social Worker</div><div class="team-exp">MSW, Family liaison specialist</div></div>
+        <div class="card team-card"><div class="team-avatar">🚑</div><div class="team-name">Rajesh Kumar</div><div class="team-role">Emergency Response</div><div class="team-exp">Paramedic · 24/7 on-call</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FACILITIES PAGE ======================== -->
+<section id="facilities" class="page-section" style="background:var(--gray-50);padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Our Facilities</p>
+      <h2 class="section-title">Everything a Senior Needs to Thrive</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">World-class amenities combined with warm, personal care — all under one roof.</p>
+    </div>
+    <div class="grid-3" style="margin-top:3rem">
+      <div class="facility-card"><div class="facility-icon-box">🛏️</div><div class="facility-body"><div class="facility-title">Comfortable Accommodation</div><div class="facility-text">Spacious single and double rooms with private bathrooms, emergency call buttons, air conditioning, and homely furnishings. Housekeeping done daily.</div><span class="facility-tag">36 Single Rooms · 20 Shared</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">🏥</div><div class="facility-body"><div class="facility-title">Medical Care Services</div><div class="facility-text">On-site clinic with daily doctor rounds, pharmacy, blood work, ECG, and specialist visits every week — cardiology, orthopedics, ophthalmology.</div><span class="facility-tag">24/7 Nursing · On-call Doctor</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">🌅</div><div class="facility-body"><div class="facility-title">Daily Activities</div><div class="facility-text">Yoga mornings, painting, music, card games, Bhajan sessions, gardening club, reading hour, and movie evenings — a full life, every day.</div><span class="facility-tag">12+ Activities Daily</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">🥗</div><div class="facility-body"><div class="facility-title">Food & Nutrition</div><div class="facility-text">Four freshly cooked vegetarian meals daily, designed by a certified nutritionist. Special diabetic, low-salt, and Jain diets available. Festival special menus.</div><span class="facility-tag">Nutritionist-Supervised</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box" style="background:linear-gradient(135deg,#fff5f5,#ffebeb)"><span style="color:#e53e3e">🚑</span></div><div class="facility-body"><div class="facility-title">Emergency Support</div><div class="facility-text">Dedicated ambulance, hospital tie-ups with CIMS and Apollo, rapid response team, and automated alert system connected to family mobiles.</div><span class="facility-tag" style="background:#fff5f5;color:#e53e3e">Response &lt; 3 min</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">🧠</div><div class="facility-body"><div class="facility-title">Memory Care Wing</div><div class="facility-text">Dedicated secure wing for residents with Alzheimer's and dementia. Specially trained staff, sensory rooms, and structured routines for cognitive health.</div><span class="facility-tag">Specialised Dementia Care</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">🏋️</div><div class="facility-body"><div class="facility-title">Physiotherapy Centre</div><div class="facility-text">Fully equipped with parallel bars, resistance equipment, and hot/cold therapy. Daily sessions by certified physiotherapists for mobility and strength.</div><span class="facility-tag">Daily Sessions Available</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">🌳</div><div class="facility-body"><div class="facility-title">Gardens & Recreation</div><div class="facility-text">Lush landscaped gardens with safe walking paths, benches, and a gazebo. Ideal for morning walks, afternoon chai, and bird watching.</div><span class="facility-tag">2 Acre Campus</span></div></div>
+      <div class="facility-card"><div class="facility-icon-box">📱</div><div class="facility-body"><div class="facility-title">Family Digital Connect</div><div class="facility-text">Dedicated tablets in every room for video calls. Monthly family health reports. Family app with live activity updates and care notes.</div><span class="facility-tag">Free Wi-Fi Throughout</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== GALLERY PAGE ======================== -->
+<section id="gallery" class="page-section" style="padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Gallery</p>
+      <h2 class="section-title">Life at Shantivan</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">Glimpses of the warmth, joy, and daily life at our home.</p>
+    </div>
+    <div class="gallery-tabs">
+      <button class="gallery-tab active" onclick="filterGallery('all',this)">All</button>
+      <button class="gallery-tab" onclick="filterGallery('activities',this)">Resident Activities</button>
+      <button class="gallery-tab" onclick="filterGallery('events',this)">Events & Celebrations</button>
+      <button class="gallery-tab" onclick="filterGallery('rooms',this)">Rooms & Facilities</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-cat="activities" onclick="openLightbox('🧘 Yoga Morning Session')"><span style="font-size:3rem">🧘</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Morning Yoga Session</div></div>
+      <div class="gallery-item" data-cat="events" onclick="openLightbox('🎉 Diwali Celebration 2024')"><span style="font-size:3rem">🪔</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Diwali Celebrations</div></div>
+      <div class="gallery-item" data-cat="rooms" onclick="openLightbox('🛏️ Deluxe Single Room')"><span style="font-size:3rem">🛏️</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Comfortable Rooms</div></div>
+      <div class="gallery-item" data-cat="activities" onclick="openLightbox('🎨 Painting Workshop')"><span style="font-size:3rem">🎨</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Art & Painting Club</div></div>
+      <div class="gallery-item" data-cat="events" onclick="openLightbox('🎂 Birthday Celebration')"><span style="font-size:3rem">🎂</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Birthday Celebrations</div></div>
+      <div class="gallery-item" data-cat="rooms" onclick="openLightbox('🏥 Medical Centre')"><span style="font-size:3rem">🏥</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">In-house Medical Clinic</div></div>
+      <div class="gallery-item" data-cat="activities" onclick="openLightbox('🎵 Bhajan Sandhya Evening')"><span style="font-size:3rem">🎵</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Bhajan Sandhya Evening</div></div>
+      <div class="gallery-item" data-cat="events" onclick="openLightbox('🌸 Navratri Garba Night')"><span style="font-size:3rem">🌸</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Navratri Garba Night</div></div>
+      <div class="gallery-item" data-cat="rooms" onclick="openLightbox('🌳 Garden & Walking Path')"><span style="font-size:3rem">🌳</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Garden & Walking Paths</div></div>
+      <div class="gallery-item" data-cat="activities" onclick="openLightbox('📚 Reading & Library Hour')"><span style="font-size:3rem">📚</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Library & Reading Hour</div></div>
+      <div class="gallery-item" data-cat="events" onclick="openLightbox('🇮🇳 Independence Day Celebration')"><span style="font-size:3rem">🇮🇳</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Independence Day</div></div>
+      <div class="gallery-item" data-cat="rooms" onclick="openLightbox('🍽️ Dining Hall')"><span style="font-size:3rem">🍽️</span><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-caption">Spacious Dining Hall</div></div>
+    </div>
+
+    <!-- Video Gallery -->
+    <div style="margin-top:4rem">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:1.5rem;color:var(--text-dark)">Video Gallery</h3>
+      <div class="grid-3">
+        <div style="background:var(--green-pale);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;border:1px solid var(--gray-200);transition:all 0.2s" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+          <div style="width:60px;height:60px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;margin-bottom:0.75rem"><i class="fas fa-play"></i></div>
+          <p style="color:var(--green);font-weight:600;font-size:0.9rem">A Day at Shantivan</p><p style="color:var(--text-muted);font-size:0.8rem">3:42 mins</p>
+        </div>
+        <div style="background:var(--gold-pale);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;border:1px solid var(--gray-200);transition:all 0.2s" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+          <div style="width:60px;height:60px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;margin-bottom:0.75rem"><i class="fas fa-play"></i></div>
+          <p style="color:var(--gold);font-weight:600;font-size:0.9rem">Resident Stories 2024</p><p style="color:var(--text-muted);font-size:0.8rem">5:18 mins</p>
+        </div>
+        <div style="background:var(--gray-100);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;border:1px solid var(--gray-200);transition:all 0.2s" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+          <div style="width:60px;height:60px;border-radius:50%;background:var(--gray-600);display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;margin-bottom:0.75rem"><i class="fas fa-play"></i></div>
+          <p style="color:var(--text-dark);font-weight:600;font-size:0.9rem">Medical Facilities Tour</p><p style="color:var(--text-muted);font-size:0.8rem">4:05 mins</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
+  <div class="lightbox-content">
+    <div id="lightboxContent" style="font-size:6rem;margin-bottom:1rem"></div>
+    <p id="lightboxCaption" style="font-size:1.1rem;color:rgba(255,255,255,0.8)"></p>
+    <p style="font-size:0.8rem;color:rgba(255,255,255,0.4);margin-top:1rem">Click anywhere to close</p>
+  </div>
+</div>
+
+<!-- ======================== DONATION PAGE ======================== -->
+<section id="donation" class="page-section" style="background:var(--gray-50);padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Make a Difference</p>
+      <h2 class="section-title">Your Donation Changes Lives</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">Every rupee you give directly supports our residents' medical care, meals, and activities.</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-section" style="max-width:700px;margin:2.5rem auto 0">
+      <div class="progress-header">
+        <span style="font-weight:600;color:var(--text-dark)">₹38,42,000 raised</span>
+        <span>Goal: ₹50,00,000</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="mainProgress" style="width:0%"></div></div>
+      <div style="font-size:0.82rem;color:var(--text-muted);margin-top:0.4rem">76.8% of annual goal reached · 248 donors this year</div>
+    </div>
+
+    <div class="donation-layout" style="margin-top:3rem">
+      <div class="donation-form-box">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:0.25rem;color:var(--text-dark)">Choose Your Impact</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">All donations are 80G tax exempt · Receipt emailed instantly</p>
+
+        <div class="amount-grid">
+          <div class="amount-btn selected" onclick="selectAmount(500,this)"><div class="amount">₹500</div><div class="label">🍛 Food for a Month</div></div>
+          <div class="amount-btn" onclick="selectAmount(1000,this)"><div class="amount">₹1,000</div><div class="label">💊 Medical Support</div></div>
+          <div class="amount-btn" onclick="selectAmount(2500,this)"><div class="amount">₹2,500</div><div class="label">🎭 Activities Fund</div></div>
+          <div class="amount-btn" onclick="selectAmount(5000,this)"><div class="amount">₹5,000</div><div class="label">🏠 Monthly Care</div></div>
+        </div>
+
+        <div class="custom-amount">
+          <label class="form-label">Or enter custom amount (₹)</label>
+          <input type="number" class="form-input" id="customAmount" placeholder="e.g. 750" oninput="setCustomAmount(this.value)">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Full Name *</label>
+          <input type="text" class="form-input" placeholder="Your full name" id="donorName">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address *</label>
+          <input type="email" class="form-input" placeholder="For receipt and 80G certificate" id="donorEmail">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX" id="donorPhone">
+        </div>
+        <div class="form-group">
+          <label class="form-label">PAN Number (for 80G)</label>
+          <input type="text" class="form-input" placeholder="ABCDE1234F" id="donorPan" style="text-transform:uppercase">
+        </div>
+
+        <div class="payment-methods">
+          <div class="pm-label">Choose Payment Method</div>
+          <div class="pm-buttons">
+            <button class="pm-btn active" onclick="selectPayment('razorpay',this)">🇮🇳 Razorpay</button>
+            <button class="pm-btn" onclick="selectPayment('upi',this)">📱 UPI / QR</button>
+            <button class="pm-btn" onclick="selectPayment('paypal',this)">🌐 PayPal</button>
+            <button class="pm-btn" onclick="selectPayment('stripe',this)">💳 Card</button>
+          </div>
+        </div>
+
+        <button class="btn btn-gold" style="width:100%;justify-content:center;margin-top:1.5rem;padding:1rem" onclick="processDonation()">
+          <i class="fas fa-heart"></i> Donate <span id="donateAmountLabel">₹500</span> Now
+        </button>
+
+        <p style="text-align:center;font-size:0.78rem;color:var(--text-muted);margin-top:0.75rem">
+          <i class="fas fa-lock"></i> 100% Secure · SSL Encrypted · 80G Tax Exempt · NGO Reg: GJ/NGO/2003/1247
+        </p>
+      </div>
+
+      <div class="donation-sidebar">
+        <div class="qr-card">
+          <h4 style="font-weight:600;color:var(--text-dark);margin-bottom:0.25rem">Pay via UPI / QR Code</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted)">Scan with any UPI app</p>
+          <div class="qr-placeholder"><i class="fas fa-qrcode"></i></div>
+          <p style="font-size:0.85rem;font-weight:600;color:var(--green)">shantivan@sbi</p>
+          <p style="font-size:0.75rem;color:var(--text-muted)">UPI ID · SBI Collect</p>
+          <button class="btn btn-outline" style="width:100%;justify-content:center;margin-top:0.75rem;font-size:0.82rem" onclick="showToast('UPI ID copied!')">
+            <i class="fas fa-copy"></i> Copy UPI ID
+          </button>
+        </div>
+
+        <div class="card" style="margin-bottom:1.25rem">
+          <h4 style="font-weight:600;font-size:0.95rem;margin-bottom:1rem">Recent Donors ❤️</h4>
+          <div id="recentDonors">
+            <div class="donor-item"><div class="donor-avatar">HP</div><div><div class="donor-name">Hetal Parikh</div><div class="donor-amount">₹5,000</div></div><div class="donor-time">2 min ago</div></div>
+            <div class="donor-item"><div class="donor-avatar" style="background:var(--gold-pale);color:var(--gold)">RM</div><div><div class="donor-name">Rajesh Mehta</div><div class="donor-amount">₹1,000</div></div><div class="donor-time">8 min ago</div></div>
+            <div class="donor-item"><div class="donor-avatar" style="background:#e8f0fe;color:#4285f4">AN</div><div><div class="donor-name">Anjali Nair</div><div class="donor-amount">₹2,500</div></div><div class="donor-time">15 min ago</div></div>
+            <div class="donor-item"><div class="donor-avatar" style="background:#fce8f3;color:#d53f8c">PS</div><div><div class="donor-name">Pranav Shah</div><div class="donor-amount">₹500</div></div><div class="donor-time">1 hr ago</div></div>
+            <div class="donor-item"><div class="donor-avatar" style="background:#fffbeb;color:#b7791f">VG</div><div><div class="donor-name">Varsha Gandhi</div><div class="donor-amount">₹10,000</div></div><div class="donor-time">2 hrs ago</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4 style="font-weight:600;font-size:0.95rem;margin-bottom:0.75rem">Bank Transfer Details</h4>
+          <div style="font-size:0.85rem;color:var(--text-muted)">
+            <div style="display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid var(--gray-200)"><span>Account Name</span><span style="color:var(--text-dark);font-weight:500">Shantivan Trust</span></div>
+            <div style="display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid var(--gray-200)"><span>Bank</span><span style="color:var(--text-dark);font-weight:500">State Bank of India</span></div>
+            <div style="display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid var(--gray-200)"><span>Account No.</span><span style="color:var(--text-dark);font-weight:500">3847 2910 0023</span></div>
+            <div style="display:flex;justify-content:space-between;padding:0.4rem 0"><span>IFSC</span><span style="color:var(--text-dark);font-weight:500">SBIN0003421</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== REVIEWS PAGE ======================== -->
+<section id="reviews" class="page-section" style="padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">What Families Say</p>
+      <h2 class="section-title">Trusted by 200+ Families</h2>
+      <div class="divider divider-center"></div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:0.75rem;margin-top:1.25rem">
+        <div style="font-size:2.5rem;font-weight:700;color:var(--text-dark);font-family:'Playfair Display',serif">4.9</div>
+        <div>
+          <div style="color:var(--gold);font-size:1.2rem">★★★★★</div>
+          <div style="font-size:0.82rem;color:var(--text-muted)">Based on 214 Google Reviews</div>
+        </div>
+        <div style="background:#4285f4;color:white;border-radius:8px;padding:0.5rem 0.75rem;font-size:0.82rem;font-weight:600;display:flex;align-items:center;gap:0.4rem;margin-left:0.5rem">
+          <i class="fab fa-google"></i> Google Reviews
+        </div>
+      </div>
+    </div>
+
+    <div class="review-carousel" style="margin-top:3rem">
+      <div class="review-track" id="reviewTrack">
+        <div class="review-card"><div class="review-avatar">SM</div><div class="review-stars">★★★★★</div><p class="review-text">"My mother moved here after a hip fracture. The physiotherapy team is outstanding — she's walking independently now. The staff is patient, kind, and professional."</p><div class="review-name">Suresh Malhotra</div><div class="review-relation">Son of resident · 3 months ago</div></div>
+        <div class="review-card"><div class="review-avatar" style="background:linear-gradient(135deg,var(--gold),var(--gold-light))">KP</div><div class="review-stars">★★★★★</div><p class="review-text">"We were worried about placing Bapu in a home. But Shantivan proved us wrong. He is happier here than he was alone at home. Thank you for this blessing."</p><div class="review-name">Kiran Patel</div><div class="review-relation">Daughter of resident · 5 months ago</div></div>
+        <div class="review-card"><div class="review-avatar" style="background:linear-gradient(135deg,#e8f0fe,#4285f4)">DR</div><div class="review-stars">★★★★★</div><p class="review-text">"As a geriatrician I have referred 12 patients here. The clinical standards, medication management, and communication with family are all exemplary."</p><div class="review-name">Dr. Rekha Agarwal</div><div class="review-relation">Geriatrician · Referring Doctor</div></div>
+        <div class="review-card"><div class="review-avatar" style="background:linear-gradient(135deg,#fce8f3,#d53f8c)">MJ</div><div class="review-stars">★★★★★</div><p class="review-text">"Festivals are celebrated beautifully here. My parents were part of the Navratri garba — they had more fun than we expected! Truly feels like a family."</p><div class="review-name">Maulik Joshi</div><div class="review-relation">Son of residents · 2 months ago</div></div>
+        <div class="review-card"><div class="review-avatar" style="background:linear-gradient(135deg,#e8fff0,var(--green))">RB</div><div class="review-stars">★★★★★</div><p class="review-text">"The food is fresh and tasty. Mummy actually gained weight here because she's eating well! The staff even remembers her food preferences. Impressive."</p><div class="review-name">Rohit Bhatt</div><div class="review-relation">Son of resident · 1 month ago</div></div>
+        <div class="review-card"><div class="review-avatar" style="background:linear-gradient(135deg,#fffbeb,#b7791f)">NS</div><div class="review-stars">★★★★★</div><p class="review-text">"I volunteered here for 6 months. The bond between staff and residents is genuinely warm — you can feel the love. I would recommend this to any family."</p><div class="review-name">Nishtha Saini</div><div class="review-relation">Former Volunteer · 4 months ago</div></div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" onclick="moveCarousel(-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="carousel-dots" id="reviewDots">
+        <div class="carousel-dot active"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+      </div>
+      <button class="carousel-btn" onclick="moveCarousel(1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div style="text-align:center;margin-top:2rem">
+      <a href="https://g.page/r/shantivan" target="_blank" class="btn btn-outline" style="font-size:0.88rem">
+        <i class="fab fa-google"></i> Write a Google Review
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== EVENTS PAGE ======================== -->
+<section id="events" class="page-section" style="background:var(--gray-50);padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Events & News</p>
+      <h2 class="section-title">Upcoming Events & Activities</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="grid-3" style="margin-top:3rem">
+      <div class="event-card">
+        <div class="event-header">
+          <div><div class="event-title">Annual Health Camp & Check-up</div></div>
+          <div class="event-date-badge"><div class="event-day">15</div><div class="event-month">Jul 2025</div></div>
+        </div>
+        <div class="event-body">
+          <div class="event-tag">🏥 Medical</div>
+          <div class="event-meta"><span><i class="fas fa-clock"></i> 9:00 AM – 4:00 PM</span><span><i class="fas fa-map-marker-alt"></i> Main Hall</span></div>
+          <p class="event-desc">Free blood tests, eye checks, BP & sugar monitoring, and specialist consultations for all residents and their families.</p>
+          <button class="btn btn-primary" style="font-size:0.82rem;padding:0.5rem 1.25rem" onclick="registerEvent('Annual Health Camp')">Register Free</button>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-header" style="background:linear-gradient(135deg,var(--gold),#d9a030)">
+          <div><div class="event-title">Monsoon Charity Dinner & Fundraiser</div></div>
+          <div class="event-date-badge"><div class="event-day">22</div><div class="event-month">Jul 2025</div></div>
+        </div>
+        <div class="event-body">
+          <div class="event-tag" style="background:var(--gold-pale);color:var(--gold)">💛 Charity</div>
+          <div class="event-meta"><span><i class="fas fa-clock"></i> 7:00 PM onwards</span><span><i class="fas fa-map-marker-alt"></i> Garden Lawn</span></div>
+          <p class="event-desc">An elegant evening with dinner, live ghazals, and a fundraising auction to support our medical fund. Families and donors welcome.</p>
+          <button class="btn btn-gold" style="font-size:0.82rem;padding:0.5rem 1.25rem" onclick="registerEvent('Charity Dinner')">Book Seats</button>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-header" style="background:linear-gradient(135deg,#6b46c1,#805ad5)">
+          <div><div class="event-title">Sawan Utsav — Festive Celebration</div></div>
+          <div class="event-date-badge"><div class="event-day">05</div><div class="event-month">Aug 2025</div></div>
+        </div>
+        <div class="event-body">
+          <div class="event-tag" style="background:#faf5ff;color:#6b46c1">🎉 Festival</div>
+          <div class="event-meta"><span><i class="fas fa-clock"></i> 5:00 PM – 9:00 PM</span><span><i class="fas fa-map-marker-alt"></i> Garden & Hall</span></div>
+          <p class="event-desc">Traditional Sawan songs, swings, special satvik prasad dinner, and cultural performances by local students.</p>
+          <button class="btn btn-outline" style="font-size:0.82rem;padding:0.5rem 1.25rem;border-color:#6b46c1;color:#6b46c1" onclick="registerEvent('Sawan Utsav')">Join Free</button>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-header" style="background:linear-gradient(135deg,#2b6cb0,#3182ce)">
+          <div><div class="event-title">Intergenerational Meet — Youth & Elders</div></div>
+          <div class="event-date-badge"><div class="event-day">10</div><div class="event-month">Aug 2025</div></div>
+        </div>
+        <div class="event-body">
+          <div class="event-tag" style="background:#ebf8ff;color:#2b6cb0">🤝 Community</div>
+          <div class="event-meta"><span><i class="fas fa-clock"></i> 10:00 AM – 1:00 PM</span><span><i class="fas fa-map-marker-alt"></i> Activity Hall</span></div>
+          <p class="event-desc">College students and residents exchange stories, play games, and cook together. A deeply enriching programme for all ages.</p>
+          <button class="btn btn-outline" style="font-size:0.82rem;padding:0.5rem 1.25rem" onclick="registerEvent('Intergenerational Meet')">Register</button>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-header" style="background:linear-gradient(135deg,#c05621,#dd6b20)">
+          <div><div class="event-title">Volunteer Orientation Day</div></div>
+          <div class="event-date-badge"><div class="event-day">18</div><div class="event-month">Aug 2025</div></div>
+        </div>
+        <div class="event-body">
+          <div class="event-tag" style="background:#fffaf0;color:#c05621">🙌 Volunteer</div>
+          <div class="event-meta"><span><i class="fas fa-clock"></i> 11:00 AM – 2:00 PM</span><span><i class="fas fa-map-marker-alt"></i> Conference Room</span></div>
+          <p class="event-desc">New volunteer induction — tour the campus, meet residents, and understand how you can contribute your skills and time.</p>
+          <button class="btn btn-primary" style="font-size:0.82rem;padding:0.5rem 1.25rem" onclick="showPage('volunteer')">Become a Volunteer</button>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-header" style="background:linear-gradient(135deg,#2f855a,#38a169)">
+          <div><div class="event-title">Independence Day at Shantivan</div></div>
+          <div class="event-date-badge"><div class="event-day">15</div><div class="event-month">Aug 2025</div></div>
+        </div>
+        <div class="event-body">
+          <div class="event-tag">🇮🇳 National</div>
+          <div class="event-meta"><span><i class="fas fa-clock"></i> 8:00 AM – 12:00 PM</span><span><i class="fas fa-map-marker-alt"></i> Main Ground</span></div>
+          <p class="event-desc">Flag hoisting, patriotic songs, poetry by residents, and a special Independence Day thali lunch. All families invited.</p>
+          <button class="btn btn-primary" style="font-size:0.82rem;padding:0.5rem 1.25rem" onclick="registerEvent('Independence Day')">RSVP Free</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Event Registration Modal -->
+    <div id="eventModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:5000;align-items:center;justify-content:center">
+      <div style="background:var(--white);border-radius:var(--radius-lg);padding:2.5rem;max-width:460px;width:90%;position:relative">
+        <button onclick="document.getElementById('eventModal').style.display='none'" style="position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--text-muted)"><i class="fas fa-times"></i></button>
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:0.25rem">Event Registration</h3>
+        <p id="eventModalName" style="color:var(--gold);font-weight:600;font-size:0.9rem;margin-bottom:1.5rem"></p>
+        <div class="form-group"><label class="form-label">Full Name</label><input type="text" class="form-input" placeholder="Your name"></div>
+        <div class="form-group"><label class="form-label">Phone</label><input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="form-group"><label class="form-label">No. of Attendees</label><input type="number" class="form-input" placeholder="1" min="1" max="10"></div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="document.getElementById('eventModal').style.display='none';showToast('Registration confirmed! Details sent to your phone.')">Confirm Registration</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== VOLUNTEER PAGE ======================== -->
+<section id="volunteer" class="page-section" style="padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Join Our Family</p>
+      <h2 class="section-title">Volunteer with Us</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">Give your time, skills, and heart — and receive more than you ever expected.</p>
+    </div>
+    <div class="volunteer-layout" style="margin-top:3rem">
+      <div>
+        <div class="volunteer-form-box">
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:1.5rem;color:var(--text-dark)">Volunteer Registration</h3>
+          <div class="form-group"><label class="form-label">Full Name *</label><input type="text" class="form-input" placeholder="Your full name"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+            <div class="form-group"><label class="form-label">Phone *</label><input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX"></div>
+            <div class="form-group"><label class="form-label">Email *</label><input type="email" class="form-input" placeholder="your@email.com"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Your Skills</label>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.4rem" id="skillsGrid">
+              <span class="gallery-tab" onclick="toggleSkill(this)">🏥 Medical</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">🎵 Music</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">🎨 Art</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">📖 Teaching</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">🍳 Cooking</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">💻 Technology</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">🧘 Yoga/Fitness</span>
+              <span class="gallery-tab" onclick="toggleSkill(this)">🚗 Transport</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Availability</label>
+            <select class="form-input">
+              <option>Weekdays (Mon–Fri)</option>
+              <option>Weekends only</option>
+              <option>Evenings only</option>
+              <option>Flexible / Any time</option>
+            </select>
+          </div>
+          <div class="form-group"><label class="form-label">Message (Optional)</label><textarea class="form-input" rows="3" placeholder="Tell us about yourself and why you'd like to volunteer..."></textarea></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitVolunteer()">
+            <i class="fas fa-hands-helping"></i> Submit Application
+          </button>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Why Volunteer with Us?</h3>
+        <div class="vol-benefits">
+          <div class="benefit-item"><div class="benefit-icon"><i class="fas fa-heart"></i></div><div><div class="benefit-title">Make a Real Difference</div><div class="benefit-text">Your presence — an hour of conversation, a music session, or help with technology — genuinely transforms a resident's day.</div></div></div>
+          <div class="benefit-item"><div class="benefit-icon" style="background:var(--gold-pale);color:var(--gold)"><i class="fas fa-certificate"></i></div><div><div class="benefit-title">Volunteer Certificate</div><div class="benefit-text">Receive a verifiable certificate of service — valuable for students, professionals, and CSR initiatives.</div></div></div>
+          <div class="benefit-item"><div class="benefit-icon"><i class="fas fa-users"></i></div><div><div class="benefit-title">Wonderful Community</div><div class="benefit-text">Join a network of 84 caring volunteers — doctors, students, artists, cooks — who share your values.</div></div></div>
+          <div class="benefit-item"><div class="benefit-icon" style="background:var(--gold-pale);color:var(--gold)"><i class="fas fa-graduation-cap"></i></div><div><div class="benefit-title">Skill Development</div><div class="benefit-text">Medical students can observe geriatric care. Social work students earn field hours. Everyone grows.</div></div></div>
+          <div class="benefit-item"><div class="benefit-icon"><i class="fas fa-smile-beam"></i></div><div><div class="benefit-title">Joy & Fulfilment</div><div class="benefit-text">Studies consistently show that volunteering with elders is one of the most fulfilling activities — you'll feel it immediately.</div></div></div>
+        </div>
+
+        <div style="background:var(--green);border-radius:var(--radius);padding:1.75rem;margin-top:2rem;color:white">
+          <h4 style="font-size:1.05rem;margin-bottom:0.5rem">🤝 Corporate Volunteering</h4>
+          <p style="font-size:0.88rem;opacity:0.85;margin-bottom:1rem">Bring your team for a CSR day at Shantivan — cook, craft, and connect with our residents. We provide all coordination and certificates.</p>
+          <button class="btn btn-white" style="font-size:0.85rem;padding:0.6rem 1.25rem" onclick="showPage('contact')">Enquire for Groups <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== CONTACT PAGE ======================== -->
+<section id="contact" class="page-section" style="background:var(--gray-50);padding-top:7rem">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Get in Touch</p>
+      <h2 class="section-title">We're Here for You</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">Whether you have a question, want a visit, or are ready to admit a family member — we're ready to help.</p>
+    </div>
+    <div class="contact-layout" style="margin-top:3rem">
+      <div>
+        <div class="contact-info-card">
+          <h3>Contact Shantivan</h3>
+          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-phone"></i></div><div><div class="contact-item-label">Phone / Helpline</div><div class="contact-item-value">+91 79 2748 3210</div><div class="contact-item-value" style="font-size:0.82rem;opacity:0.75">+91 98765 43210 (WhatsApp)</div></div></div>
+          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-envelope"></i></div><div><div class="contact-item-label">Email</div><div class="contact-item-value">care@shantivan.org</div><div class="contact-item-value" style="font-size:0.82rem;opacity:0.75">donations@shantivan.org</div></div></div>
+          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div><div><div class="contact-item-label">Address</div><div class="contact-item-value">Plot 47, Shantivan Campus<br>Near Sola Civil Hospital<br>Gota, Ahmedabad – 382481<br>Gujarat, India</div></div></div>
+          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-clock"></i></div><div><div class="contact-item-label">Visiting Hours</div><div class="contact-item-value">10:00 AM – 12:30 PM</div><div class="contact-item-value" style="font-size:0.82rem;opacity:0.75">4:00 PM – 7:00 PM (Daily)</div></div></div>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://wa.me/919876543210" class="social-btn" title="WhatsApp" style="background:rgba(37,211,102,0.25)"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="map-embed" style="margin-top:1.25rem">
+          <div style="text-align:center">
+            <i class="fas fa-map-marked-alt" style="font-size:2.5rem;margin-bottom:0.75rem;color:var(--green)"></i>
+            <p style="color:var(--green);font-weight:600;font-size:0.9rem">Shantivan, Gota, Ahmedabad</p>
+            <p style="color:var(--text-muted);font-size:0.8rem">Map loads when page is published</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-box">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:1.5rem;color:var(--text-dark)">Send us a Message</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+          <div class="form-group"><label class="form-label">Full Name *</label><input type="text" class="form-input" placeholder="Your name"></div>
+          <div class="form-group"><label class="form-label">Phone *</label><input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Email *</label><input type="email" class="form-input" placeholder="your@email.com"></div>
+        <div class="form-group">
+          <label class="form-label">Enquiry Type</label>
+          <select class="form-input">
+            <option>Admission Enquiry</option>
+            <option>Donation / Sponsorship</option>
+            <option>Volunteering</option>
+            <option>Event Registration</option>
+            <option>Medical Query</option>
+            <option>General Question</option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label">Message *</label><textarea class="form-input" rows="5" placeholder="Tell us how we can help you..."></textarea></div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitContact()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.75rem;text-align:center">We typically respond within 2–4 hours · Mon–Sun 8 AM to 8 PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== ADMIN PAGE ======================== -->
+<section id="admin" class="page-section" style="padding-top:5rem;background:var(--warm-bg)">
+  <div id="adminLogin" style="min-height:80vh;display:flex;align-items:center">
+    <div class="admin-login-box" style="margin:0 auto">
+      <div style="text-align:center;margin-bottom:2rem">
+        <div style="width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--green),var(--green-light));display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:white;margin:0 auto 1rem"><i class="fas fa-lock"></i></div>
+        <h2 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--text-dark)">Admin Panel</h2>
+        <p style="color:var(--text-muted);font-size:0.88rem">Shantivan Senior Care Home</p>
+      </div>
+      <div class="form-group"><label class="form-label">Username</label><input type="text" class="form-input" placeholder="admin" id="adminUser"></div>
+      <div class="form-group"><label class="form-label">Password</label><input type="password" class="form-input" placeholder="••••••••" id="adminPass"></div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:0.5rem" onclick="adminLogin()">
+        <i class="fas fa-sign-in-alt"></i> Secure Login
+      </button>
+      <p style="text-align:center;font-size:0.78rem;color:var(--text-muted);margin-top:1rem">Demo: admin / admin123</p>
+    </div>
+  </div>
+
+  <div id="adminDashboard" style="display:none">
+    <div class="admin-dashboard">
+      <div class="admin-sidebar">
+        <div style="text-align:center;padding:1rem 0.5rem 2rem">
+          <div style="width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--gold-light);margin:0 auto 0.5rem"><i class="fas fa-heart"></i></div>
+          <div style="color:white;font-weight:600;font-size:0.9rem">Admin Panel</div>
+        </div>
+        <div class="admin-nav-item active" onclick="switchAdminTab('dashboard',this)"><i class="fas fa-tachometer-alt"></i> Dashboard</div>
+        <h3>Manage</h3>
+        <div class="admin-nav-item" onclick="switchAdminTab('donations',this)"><i class="fas fa-donate"></i> Donations</div>
+        <div class="admin-nav-item" onclick="switchAdminTab('gallery',this)"><i class="fas fa-images"></i> Gallery</div>
+        <div class="admin-nav-item" onclick="switchAdminTab('events',this)"><i class="fas fa-calendar"></i> Events</div>
+        <div class="admin-nav-item" onclick="switchAdminTab('volunteers',this)"><i class="fas fa-hands-helping"></i> Volunteers</div>
+        <div class="admin-nav-item" onclick="switchAdminTab('reviews',this)"><i class="fas fa-star"></i> Reviews</div>
+        <div class="admin-nav-item" onclick="switchAdminTab('contacts',this)"><i class="fas fa-envelope"></i> Inquiries</div>
+        <h3>Reports</h3>
+        <div class="admin-nav-item" onclick="showToast('Donation report exported as CSV!')"><i class="fas fa-file-export"></i> Export Donors</div>
+        <div class="admin-nav-item" onclick="showToast('Report generated!')"><i class="fas fa-chart-bar"></i> Analytics</div>
+        <div class="admin-nav-item" style="margin-top:2rem;color:rgba(255,100,100,0.8)" onclick="adminLogout()"><i class="fas fa-sign-out-alt"></i> Logout</div>
+      </div>
+      <div class="admin-main">
+        <div id="tab-dashboard">
+          <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:0.25rem;color:var(--text-dark)">Good morning, Admin 👋</h2>
+          <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:2rem">Here's what's happening at Shantivan today.</p>
+          <div class="admin-metrics">
+            <div class="metric-card"><div class="metric-num">127</div><div class="metric-label">Total Residents</div><div class="metric-change">↑ 3 this month</div></div>
+            <div class="metric-card"><div class="metric-num">₹84K</div><div class="metric-label">Donations This Month</div><div class="metric-change">↑ 12% vs last month</div></div>
+            <div class="metric-card"><div class="metric-num">84</div><div class="metric-label">Active Volunteers</div><div class="metric-change">↑ 6 new this month</div></div>
+            <div class="metric-card"><div class="metric-num">12</div><div class="metric-label">Pending Inquiries</div><div class="metric-change" style="color:var(--gold)">Needs attention</div></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem">
+            <div class="card">
+              <h4 style="font-weight:600;margin-bottom:1rem">Recent Donations</h4>
+              <div style="font-size:0.85rem">
+                <div style="display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid var(--gray-200)"><span>Hetal Parikh</span><span style="color:var(--green);font-weight:600">₹5,000</span></div>
+                <div style="display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid var(--gray-200)"><span>Rajesh Mehta</span><span style="color:var(--green);font-weight:600">₹1,000</span></div>
+                <div style="display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid var(--gray-200)"><span>Anjali Nair</span><span style="color:var(--green);font-weight:600">₹2,500</span></div>
+                <div style="display:flex;justify-content:space-between;padding:0.5rem 0"><span>Varsha Gandhi</span><span style="color:var(--green);font-weight:600">₹10,000</span></div>
+              </div>
+              <button class="btn btn-outline" style="margin-top:1rem;font-size:0.82rem;padding:0.5rem 1rem" onclick="showToast('Exported to CSV!')"><i class="fas fa-download"></i> Export All</button>
+            </div>
+            <div class="card">
+              <h4 style="font-weight:600;margin-bottom:1rem">Pending Tasks</h4>
+              <div style="font-size:0.85rem">
+                <div style="display:flex;align-items:center;gap:0.5rem;padding:0.5rem 0;border-bottom:1px solid var(--gray-200)"><span style="width:8px;height:8px;background:var(--gold);border-radius:50%;flex-shrink:0"></span>Review 3 new volunteer applications</div>
+                <div style="display:flex;align-items:center;gap:0.5rem;padding:0.5rem 0;border-bottom:1px solid var(--gray-200)"><span style="width:8px;height:8px;background:#e53e3e;border-radius:50%;flex-shrink:0"></span>12 contact inquiries awaiting reply</div>
+                <div style="display:flex;align-items:center;gap:0.5rem;padding:0.5rem 0;border-bottom:1px solid var(--gray-200)"><span style="width:8px;height:8px;background:var(--green);border-radius:50%;flex-shrink:0"></span>Upload July event photos</div>
+                <div style="display:flex;align-items:center;gap:0.5rem;padding:0.5rem 0"><span style="width:8px;height:8px;background:var(--green);border-radius:50%;flex-shrink:0"></span>Send monthly donor receipts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="tab-donations" style="display:none">
+          <h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Manage Donations</h2>
+          <div style="display:flex;gap:0.75rem;margin-bottom:1.5rem;flex-wrap:wrap">
+            <input type="text" class="form-input" placeholder="Search donor..." style="flex:1;min-width:200px">
+            <select class="form-input" style="width:160px"><option>All Methods</option><option>Razorpay</option><option>UPI</option><option>Bank</option></select>
+            <button class="btn btn-primary" style="font-size:0.85rem;padding:0.65rem 1.25rem" onclick="showToast('Exported to CSV!')"><i class="fas fa-download"></i> Export</button>
+          </div>
+          <div style="background:var(--white);border-radius:var(--radius);border:1px solid var(--gray-200);overflow:auto">
+            <table style="width:100%;border-collapse:collapse;font-size:0.85rem">
+              <thead><tr style="background:var(--gray-50)">
+                <th style="padding:0.85rem 1rem;text-align:left;font-weight:600;color:var(--text-muted)">Donor</th>
+                <th style="padding:0.85rem 1rem;text-align:left;font-weight:600;color:var(--text-muted)">Amount</th>
+                <th style="padding:0.85rem 1rem;text-align:left;font-weight:600;color:var(--text-muted)">Method</th>
+                <th style="padding:0.85rem 1rem;text-align:left;font-weight:600;color:var(--text-muted)">Date</th>
+                <th style="padding:0.85rem 1rem;text-align:left;font-weight:600;color:var(--text-muted)">Receipt</th>
+              </tr></thead>
+              <tbody>
+                <tr style="border-top:1px solid var(--gray-200)"><td style="padding:0.75rem 1rem">Hetal Parikh</td><td style="padding:0.75rem 1rem;color:var(--green);font-weight:600">₹5,000</td><td style="padding:0.75rem 1rem">Razorpay</td><td style="padding:0.75rem 1rem;color:var(--text-muted)">21 Jun 2025</td><td style="padding:0.75rem 1rem"><button onclick="showToast('Receipt sent!')" style="background:var(--green-pale);color:var(--green);border:none;border-radius:6px;padding:0.3rem 0.75rem;cursor:pointer;font-size:0.8rem">Send</button></td></tr>
+                <tr style="border-top:1px solid var(--gray-200)"><td style="padding:0.75rem 1rem">Varsha Gandhi</td><td style="padding:0.75rem 1rem;color:var(--green);font-weight:600">₹10,000</td><td style="padding:0.75rem 1rem">Bank Transfer</td><td style="padding:0.75rem 1rem;color:var(--text-muted)">20 Jun 2025</td><td style="padding:0.75rem 1rem"><button onclick="showToast('Receipt sent!')" style="background:var(--green-pale);color:var(--green);border:none;border-radius:6px;padding:0.3rem 0.75rem;cursor:pointer;font-size:0.8rem">Send</button></td></tr>
+                <tr style="border-top:1px solid var(--gray-200)"><td style="padding:0.75rem 1rem">Anjali Nair</td><td style="padding:0.75rem 1rem;color:var(--green);font-weight:600">₹2,500</td><td style="padding:0.75rem 1rem">UPI</td><td style="padding:0.75rem 1rem;color:var(--text-muted)">20 Jun 2025</td><td style="padding:0.75rem 1rem"><button onclick="showToast('Receipt sent!')" style="background:var(--green-pale);color:var(--green);border:none;border-radius:6px;padding:0.3rem 0.75rem;cursor:pointer;font-size:0.8rem">Send</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div id="tab-gallery" style="display:none">
+          <h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Manage Gallery</h2>
+          <div style="border:2px dashed var(--gray-200);border-radius:var(--radius);padding:3rem;text-align:center;cursor:pointer;transition:all 0.2s" onmouseover="this.style.borderColor='var(--green)'" onmouseout="this.style.borderColor='var(--gray-200)'" onclick="showToast('File picker would open here in production')">
+            <i class="fas fa-cloud-upload-alt" style="font-size:2.5rem;color:var(--gray-400);margin-bottom:1rem;display:block"></i>
+            <p style="font-weight:600;color:var(--text-dark)">Click to upload images or videos</p>
+            <p style="color:var(--text-muted);font-size:0.85rem">JPG, PNG, MP4 up to 50MB each</p>
+          </div>
+        </div>
+        <div id="tab-events" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Manage Events</h2><p style="color:var(--text-muted)">Event management interface would appear here with create/edit/delete capabilities.</p></div>
+        <div id="tab-volunteers" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Volunteer Applications</h2><p style="color:var(--text-muted)">Volunteer application management with approve/reject and status tracking.</p></div>
+        <div id="tab-reviews" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Manage Reviews</h2><p style="color:var(--text-muted)">Review moderation panel with Google Reviews sync integration.</p></div>
+        <div id="tab-contacts" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--text-dark)">Contact Inquiries</h2><p style="color:var(--text-muted)">All contact form submissions appear here with reply functionality.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter" class="page-section active">
+  <div class="newsletter-inner">
+    <h2>Stay Connected with Shantivan</h2>
+    <p>Get monthly newsletters with stories from our residents, upcoming events, and ways to help.</p>
+    <div class="newsletter-form">
+      <input type="email" class="newsletter-input" placeholder="Enter your email address" id="newsletterEmail">
+      <button class="newsletter-btn" onclick="subscribeNewsletter()">Subscribe <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:1rem">
+          <div class="logo-icon"><i class="fas fa-heart"></i></div>
+          <div class="logo-text"><div class="logo-name" style="color:var(--gold-light)">Shantivan</div><div class="logo-tagline" style="color:rgba(255,255,255,0.5)">Senior Care Home</div></div>
+        </div>
+        <p>A loving home for Gujarat's elders since 2003. Committed to dignity, wellness, and community for every resident.</p>
+        <div class="social-links" style="margin-top:1.25rem">
+          <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('home')">Home</a></li>
+          <li><a href="#" onclick="showPage('about')">About Us</a></li>
+          <li><a href="#" onclick="showPage('facilities')">Facilities</a></li>
+          <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+          <li><a href="#" onclick="showPage('donation')">Donate</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('volunteer')">Volunteer</a></li>
+          <li><a href="#" onclick="showPage('events')">Events</a></li>
+          <li><a href="#" onclick="showPage('reviews')">Reviews</a></li>
+          <li><a href="#" onclick="showPage('donation')">Corporate CSR</a></li>
+          <li><a href="#" onclick="showPage('admin')">Admin Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+917927483210"><i class="fas fa-phone" style="margin-right:0.4rem;font-size:0.75rem"></i>+91 79 2748 3210</a></li>
+          <li><a href="mailto:care@shantivan.org"><i class="fas fa-envelope" style="margin-right:0.4rem;font-size:0.75rem"></i>care@shantivan.org</a></li>
+          <li><a href="https://wa.me/919876543210"><i class="fab fa-whatsapp" style="margin-right:0.4rem;font-size:0.75rem"></i>WhatsApp Us</a></li>
+          <li><a href="#" onclick="showPage('contact')"><i class="fas fa-map-marker-alt" style="margin-right:0.4rem;font-size:0.75rem"></i>Gota, Ahmedabad</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shantivan Senior Care Home Trust. All rights reserved. | NGO Reg: GJ/NGO/2003/1247 | 80G: AACTS1234D</p>
+      <p style="color:rgba(255,255,255,0.4)">Made with ❤️ for our elders</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ---- NAVIGATION ----
+let currentPage = 'home';
+const homePages = ['home','stats','about-home','stories','newsletter'];
+
+function showPage(page) {
+  document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('#navLinks a').forEach(a => a.classList.remove('active'));
+
+  const navEl = document.getElementById('nav-' + page);
+  if (navEl) navEl.classList.add('active');
+
+  if (page === 'home') {
+    homePages.forEach(p => {
+      const el = document.getElementById(p);
+      if (el) el.classList.add('active');
+    });
+    document.getElementById('newsletter').classList.add('active');
+  } else {
+    const el = document.getElementById(page);
+    if (el) el.classList.add('active');
+    document.getElementById('newsletter').classList.add('active');
+  }
+
+  currentPage = page;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  if (page === 'donation') {
+    setTimeout(() => {
+      const p = document.getElementById('mainProgress');
+      if (p) p.style.width = '76.8%';
+    }, 300);
+  }
+}
+
+// ---- THEME ----
+function toggleTheme() {
+  const body = document.body;
+  const isDark = body.getAttribute('data-theme') === 'dark';
+  body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('themeIcon').className = isDark ? 'fas fa-moon' : 'fas fa-sun';
+  localStorage.setItem('theme', isDark ? 'light' : 'dark');
+}
+if (localStorage.getItem('theme') === 'dark') {
+  document.body.setAttribute('data-theme', 'dark');
+  document.getElementById('themeIcon').className = 'fas fa-sun';
+}
+
+// ---- LANGUAGE ----
+function setLang(lang) {
+  document.body.setAttribute('data-lang', lang);
+  document.querySelectorAll('.en,.hi,.gu').forEach(el => el.style.display = 'none');
+  document.querySelectorAll('.' + lang).forEach(el => el.style.display = 'inline');
+  if (lang === 'en') document.querySelectorAll('.en').forEach(el => el.style.display = 'inline');
+}
+
+// ---- MOBILE MENU ----
+function toggleMobileMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// ---- GALLERY ----
+function filterGallery(cat, btn) {
+  document.querySelectorAll('.gallery-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    if (cat === 'all' || item.dataset.cat === cat) {
+      item.style.display = 'flex';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+function openLightbox(content) {
+  const parts = content.split(' ');
+  document.getElementById('lightboxContent').textContent = parts[0];
+  document.getElementById('lightboxCaption').textContent = parts.slice(1).join(' ');
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ---- DONATION ----
+let selectedAmount = 500;
+function selectAmount(amount, el) {
+  document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('selected'));
+  el.classList.add('selected');
+  selectedAmount = amount;
+  document.getElementById('donateAmountLabel').textContent = '₹' + amount.toLocaleString('en-IN');
+  document.getElementById('customAmount').value = '';
+}
+function setCustomAmount(val) {
+  document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('selected'));
+  selectedAmount = parseInt(val) || 0;
+  document.getElementById('donateAmountLabel').textContent = '₹' + (selectedAmount || 0).toLocaleString('en-IN');
+}
+function selectPayment(method, el) {
+  document.querySelectorAll('.pm-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+}
+function processDonation() {
+  const name = document.getElementById('donorName').value;
+  const email = document.getElementById('donorEmail').value;
+  if (!name || !email) { showToast('Please fill name and email.', 'error'); return; }
+  showToast('✅ Thank you ' + name.split(' ')[0] + '! Receipt sent to ' + email);
+  addDonorToList(name, selectedAmount);
+}
+function addDonorToList(name, amount) {
+  const initials = name.split(' ').map(w => w[0]).join('').substring(0,2).toUpperCase();
+  const colors = ['var(--green-pale)','var(--gold-pale)','#e8f0fe','#fce8f3'];
+  const textColors = ['var(--green)','var(--gold)','#4285f4','#d53f8c'];
+  const i = Math.floor(Math.random() * 4);
+  const el = document.createElement('div');
+  el.className = 'donor-item';
+  el.innerHTML = `<div class="donor-avatar" style="background:${colors[i]};color:${textColors[i]}">${initials}</div><div><div class="donor-name">${name}</div><div class="donor-amount">₹${amount.toLocaleString('en-IN')}</div></div><div class="donor-time">just now</div>`;
+  const list = document.getElementById('recentDonors');
+  list.insertBefore(el, list.firstChild);
+}
+
+// ---- REVIEWS CAROUSEL ----
+let carouselPos = 0;
+const totalCards = 6;
+function moveCarousel(dir) {
+  const track = document.getElementById('reviewTrack');
+  const dots = document.querySelectorAll('.carousel-dot');
+  const visibleCards = window.innerWidth < 640 ? 1 : window.innerWidth < 900 ? 2 : 3;
+  const maxPos = totalCards - visibleCards;
+  carouselPos = Math.max(0, Math.min(maxPos, carouselPos + dir));
+  const cardWidth = track.querySelector('.review-card').offsetWidth + 24;
+  track.style.transform = `translateX(-${carouselPos * cardWidth}px)`;
+  dots.forEach((d, i) => d.classList.toggle('active', i === carouselPos));
+}
+setInterval(() => { if (currentPage === 'reviews') moveCarousel(1); }, 4000);
+
+// ---- EVENTS ----
+function registerEvent(name) {
+  document.getElementById('eventModalName').textContent = name;
+  document.getElementById('eventModal').style.display = 'flex';
+}
+
+// ---- VOLUNTEER ----
+function toggleSkill(el) { el.classList.toggle('active'); }
+function submitVolunteer() {
+  showToast('✅ Volunteer application submitted! We\'ll call you within 24 hours.');
+}
+
+// ---- CONTACT ----
+function submitContact() {
+  showToast('✅ Message sent! We\'ll respond within 4 hours.');
+}
+
+// ---- NEWSLETTER ----
+function subscribeNewsletter() {
+  const email = document.getElementById('newsletterEmail').value;
+  if (!email || !email.includes('@')) { showToast('Please enter a valid email.'); return; }
+  showToast('✅ Subscribed! Welcome to the Shantivan family.');
+  document.getElementById('newsletterEmail').value = '';
+}
+
+// ---- ADMIN ----
+function adminLogin() {
+  const user = document.getElementById('adminUser').value;
+  const pass = document.getElementById('adminPass').value;
+  if (user === 'admin' && pass === 'admin123') {
+    document.getElementById('adminLogin').style.display = 'none';
+    document.getElementById('adminDashboard').style.display = 'block';
+  } else {
+    showToast('Invalid credentials. Try admin / admin123');
+  }
+}
+function adminLogout() {
+  document.getElementById('adminDashboard').style.display = 'none';
+  document.getElementById('adminLogin').style.display = 'flex';
+  document.getElementById('adminUser').value = '';
+  document.getElementById('adminPass').value = '';
+}
+function switchAdminTab(tab, el) {
+  document.querySelectorAll('.admin-nav-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelectorAll('[id^="tab-"]').forEach(t => t.style.display = 'none');
+  const tabEl = document.getElementById('tab-' + tab);
+  if (tabEl) tabEl.style.display = 'block';
+}
+
+// ---- TOAST ----
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3500);
+}
+
+// ---- COUNTER ANIMATION ----
+function animateCounters() {
+  document.querySelectorAll('[data-target]').forEach(el => {
+    const target = parseInt(el.getAttribute('data-target'));
+    let current = 0;
+    const step = target / 50;
+    const timer = setInterval(() => {
+      current = Math.min(current + step, target);
+      el.textContent = Math.floor(current);
+      if (current >= target) clearInterval(timer);
+    }, 30);
+  });
+}
+setTimeout(animateCounters, 800);
+
+// ---- NAVBAR SCROLL ----
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.style.boxShadow = window.scrollY > 20 ? '0 2px 20px rgba(0,0,0,0.1)' : 'none';
+});
+
+// ---- INTERSECTION OBSERVER for animations ----
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.style.opacity = '1';
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.card,.facility-card,.event-card,.story-card').forEach(el => {
+  el.style.opacity = '0.95';
+  observer.observe(el);
+});
+
+// Admin Enter key
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && document.getElementById('admin').classList.contains('active')) {
+    adminLogin();
+  }
+  if (e.key === 'Escape') closeLightbox();
+});
+</script>
+</body>
+</html>
